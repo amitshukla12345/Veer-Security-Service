@@ -17,10 +17,10 @@ export const COMPANY = {
 
   email: "veersspandey21@gmail.com",
   emailHref: "mailto:veersspandey21@gmail.com",
-  web3formsAccessKey: "", // GET YOUR KEY FROM https://web3forms.com/ AND PASTE IT HERE
+  web3formsAccessKey: "bf1ab7b9-c4d2-4ae9-85b4-5b5faa66f934", // GET YOUR KEY FROM https://web3forms.com/ AND PASTE IT HERE
 
   address: "Room No.1, Babubhai Niwas, V.M. Road, Nehru Nagar, Vile Parle (W), Mumbai - 400 056.",
-  serviceLocations: "SERVICE_LOCATIONS_HERE", // e.g. "Delhi NCR, Mumbai, Pune"
+  serviceLocations: "Mumbai, Vile Parle, Andheri, Bandra, Thane, Navi Mumbai & Maharashtra",
 
   // ── Social (optional — remove if not applicable) ──
   social: {
@@ -124,17 +124,17 @@ export const SERVICES = [
 ];
 
 export const INDUSTRIES = [
-  { icon: "🏢", title: "Corporate Offices",       description: "Access control and professional security for corporate campuses and office buildings." },
-  { icon: "🏘️", title: "Residential Societies",   description: "Gate management and round-the-clock security for housing societies and gated communities." },
-  { icon: "🏭", title: "Industries & Factories",  description: "Perimeter security and asset protection for manufacturing units and industrial facilities." },
-  { icon: "🏥", title: "Hospitals",               description: "Sensitive and professional security management for healthcare facilities." },
-  { icon: "🎓", title: "Schools & Colleges",      description: "Campus security ensuring a safe learning environment for students and staff." },
-  { icon: "🏨", title: "Hotels",                  description: "Discreet and professional security for hospitality establishments." },
-  { icon: "🛒", title: "Malls & Retail",          description: "Crowd management and theft prevention for retail and commercial spaces." },
-  { icon: "🏗️", title: "Construction Sites",      description: "Equipment and site security for ongoing construction projects." },
-  { icon: "🎪", title: "Events",                  description: "Organised security deployment for corporate, social and public events." },
-  { icon: "🏛️", title: "Government Sectors",      description: "High-level security and strict access control for government buildings and public institutions." },
-  { icon: "🌳", title: "Parks & Gardens",         description: "Vigilant patrolling and safety management for public parks, botanical gardens and recreational areas." },
+  { icon: "🏢", title: "Corporate Offices", description: "Access control and professional security for corporate campuses and office buildings." },
+  { icon: "🏘️", title: "Residential Societies", description: "Gate management and round-the-clock security for housing societies and gated communities." },
+  { icon: "🏭", title: "Industries & Factories", description: "Perimeter security and asset protection for manufacturing units and industrial facilities." },
+  { icon: "🏥", title: "Hospitals", description: "Sensitive and professional security management for healthcare facilities." },
+  { icon: "🎓", title: "Schools & Colleges", description: "Campus security ensuring a safe learning environment for students and staff." },
+  { icon: "🏨", title: "Hotels", description: "Discreet and professional security for hospitality establishments." },
+  { icon: "🛒", title: "Malls & Retail", description: "Crowd management and theft prevention for retail and commercial spaces." },
+  { icon: "🏗️", title: "Construction Sites", description: "Equipment and site security for ongoing construction projects." },
+  { icon: "🎪", title: "Events", description: "Organised security deployment for corporate, social and public events." },
+  { icon: "🏛️", title: "Government Sectors", description: "High-level security and strict access control for government buildings and public institutions." },
+  { icon: "🌳", title: "Parks & Gardens", description: "Vigilant patrolling and safety management for public parks, botanical gardens and recreational areas." },
 ];
 
 export const WHY_CHOOSE_US = [

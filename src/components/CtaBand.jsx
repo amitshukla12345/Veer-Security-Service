@@ -4,7 +4,7 @@ import { COMPANY } from '../data/siteData';
 
 export default function CtaBand() {
   const navigate = useNavigate();
-  const waLink = `https://wa.me/${COMPANY.whatsappNumber}?text=Hello+Veer+Security+Service%2C+I+would+like+to+get+a+security+quotation+for+my+premises.`;
+  const waLink = `https://wa.me/${COMPANY.whatsappNumber}?text=Hello+Veer+Security+Service%2C+I+would+like+to+get+a+quotation+for+security+and+housekeeping+services.`;
 
   const scrollToQuote = (e) => {
     e.preventDefault();
@@ -20,8 +20,8 @@ export default function CtaBand() {
     <div className="cta-band">
       <div className="container cta-band-inner">
         <div className="cta-band-text">
-          <h2>Ready to Secure Your Premises?</h2>
-          <p>Contact us today to discuss your security requirements and get a tailored proposal.</p>
+          <h2>Ready to Secure & Maintain Your Premises?</h2>
+          <p>Contact us today for professional security guards, supervisors, and top-tier housekeeping & facility management services.</p>
         </div>
         <div className="cta-band-btns">
           <a href="/contact#quote" className="btn btn-dark" onClick={scrollToQuote}>
